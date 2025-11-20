@@ -1,0 +1,97 @@
+html {
+  font-family:  sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #1e1e1e;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+}
+
+/* MAIN CARD */
+#wrapper {
+  width: 480px;
+  background-color: #3b3b3b;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0px 0px 30px rgba(0,0,0,0.4);
+  text-align: center;
+  color: #fff;
+}
+
+/* Title Bar */
+h1 {
+  background-color: #111;
+  padding: 15px 0;
+  margin: 0 0 20px 0;
+  border-radius: 12px;
+  font-size: 32px;
+}
+
+/* Paragraph / Instruction */
+#wrapper p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 10px 0;
+}
+
+/* Guess Label */
+#guess {
+  font-size: 32px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* Input Box */
+#guessField {
+  width: 80%;
+  height: 50px;
+  font-size: 22px;
+  border: 3px solid #888;
+  border-radius: 8px;
+  text-align: center;
+  margin-top: 15px;
+  outline: none;
+  background-color: #fff;
+  color: #000;
+}
+
+/* Submit Button */
+#subt {
+  width: 60%;
+  height: 50px;
+  background-color: #000;
+  color: #fff;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+#subt:hover {
+  background-color: #222;
+}
+
+/* RESULT TEXT SECTION */
+.resultParas p {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+/* Remove ugly background from guesses */
+.guesses {
+  color: #ffd369;
+  font-weight: bold;
+}
+
+.lastResult {
+  color: #ff7675;
+  font-weight: bold;
+}
+
